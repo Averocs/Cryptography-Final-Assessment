@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14124a">
+  <title>Cipher Coast · An RSA Adventure</title>
+  <link rel="stylesheet" href="game.css">
+</head>
+<body>
+  <div id="scene" aria-hidden="true"><div id="sparkles"></div><div id="glow"></div></div>
+  <nav aria-label="Game controls">
+    <button id="menu" class="icon" aria-label="Game menu" title="Game menu" hidden></button>
+    <button id="sound" class="icon" aria-label="Sound effects" title="Sound effects" aria-pressed="true"></button>
+    <button id="full" class="icon" aria-label="Full screen" title="Full screen"></button>
+  </nav>
+  <main>
+    <section id="titleScreen">
+      <h1><canvas width="340" height="133" id="logo" aria-label="Cipher Coast">Cipher Coast</canvas></h1>
+      <div class="tagline">An RSA Adventure</div>
+      <div class="choices">
+        <button id="start" class="primary"></button>
+        <button id="guide" class="secondary">How to play</button>
+      </div>
+    </section>
+    <section id="console" class="panel" hidden>
+      <header>
+        <span class="station"><i class="lamp"></i><span id="station"></span></span>
+        <span id="points"></span>
+      </header>
+      <div class="progress" aria-label="Mission progress"></div>
+      <div class="body">
+        <h2 id="heading" tabindex="-1"></h2>
+        <p id="brief"></p>
+        <div id="board"></div>
+        <div id="feedback" role="status"></div>
+        <div id="actions"></div>
+      </div>
+    </section>
+  </main>
+  <dialog class="panel" aria-labelledby="dialogTitle">
+    <header><span id="dialogTitle"></span><button class="close" aria-label="Close">×</button></header>
+    <div id="dialogBody" class="body"></div>
+  </dialog>
+  <script src="game.js"></script>
+</body>
+</html>
